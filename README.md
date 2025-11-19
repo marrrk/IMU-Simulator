@@ -64,6 +64,6 @@ There is the disadvantage of having less accuracy with the slower sample rate, e
 ## Graphs of Results
 The following graphs show the results of the process;
 
-![Accelerometer Sensor Data](https://github.com/marrrk/IMU-Simulator/Accelerometer.png)
+![Accelerometer Sensor Data](https://github.com/marrrk/IMU-Simulator/blob/main/graphs/Accelerometer.png)
 
-![Gyrosocope Senor Data](https://github.com/marrrk/IMU-Simulator/graphs/Gyroscope.png)
+![Gyrosocope Senor Data](https://github.com/marrrk/IMU-Simulator/blob/main/graphs/Gyroscope.png)
